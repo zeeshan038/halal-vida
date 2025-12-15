@@ -1,7 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
-import heroVideo from '../assets/halal-vida-video.mp4';
 import logo from '../assets/logo.png';
 
 const Hero = () => {
@@ -14,7 +13,7 @@ const Hero = () => {
                 muted
                 className="absolute top-0 left-0 w-full h-full object-cover z-0"
             >
-                <source src={heroVideo} type="video/mp4" />
+                <source src="/halal-vida-video.mp4" type="video/mp4" />
             </video>
 
             {/* Gradient Overlay for Readability - Adjusts based on theme */}
