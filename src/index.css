@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-jungle-green: #011c1c;
+  --color-cream: #fdfbf7;
+  --color-dark-green: #0f3d3d;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply antialiased;
+  }
+}
